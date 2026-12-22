@@ -3,7 +3,7 @@ module github.com/amberpixels/years
 go 1.26.0
 
 require (
-	github.com/amberpixels/k1 v0.3.0
+	github.com/amberpixels/k1 v0.4.0
 	github.com/djherbis/times v1.6.0
 	github.com/expectto/be v1.0.0-rc.10
 )
